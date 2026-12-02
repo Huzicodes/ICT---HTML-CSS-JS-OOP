@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HuziBuzi</title>
+    <link rel="stylesheet" href = "style.css">
+</head>
+<body>
+    <div class = "navbar" id = "navbar">
+        <nav>
+            <table style = "padding:20px;">
+                <tr>
+                    <td><a href = #tagline>Home</a></td>
+                    <td style = "padding-left:30px;"><a href = #gallery>View Stats</a></td>
+                </tr>
+            </table>
+        </nav>
+    </div>
+    <div class = "homepage" id="home">
+        <h1 align = "center" id = "tagline">Serve in one of the greatest armies out there</h1>
+        <img src = assets/cover_img.jpg id = "cover-img">
+        <br><br>
+        <table id = "gallery">
+            <tr>
+                <td align = "center"><img src = "assets/gallery_img1.jpg" id = "gallery_img"></td>
+                <td align = "left">
+                    <h3 class="gallery-item-header">AIR-FORCE</h3>
+                    <ul>
+                        <li class = "gallery-item">420 combat jets</li>
+                        <li class = "gallery-item">1,400 total military aircraft across the armed forces</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td align = "center"><img src = "assets/gallery_img2.jpg" id = "gallery_img"></td>
+                <td align = "left">
+                    <h3 class="gallery-item-header">GROUND-FORCE</h3>
+                    <ul>
+                        <li class = "gallery-item">660,000 personnel</li>
+                        <li class = "gallery-item">2,570 main battle tanks</li>
+                        <li class = "gallery-item">4,600 artillery pieces</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td align = "center"><img src = "assets/gallery_img3.jpg" id = "gallery_img"></td>
+                <td align = "left">
+                    <h3 class="gallery-item-header">NAVY</h3>
+                    <ul>
+                        <li class = "gallery-item">6 – 9 Submarines</li>
+                        <li class = "gallery-item">8 – 10 Frigates</li>
+                        <li class = "gallery-item">6 – 10 Corvettes</li>
+                        <li class = "gallery-item">9 – 15 Auxillary Support</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+        <br><br>
+        <input type = "button" onclick = "gotoresgister()" value = "Fill Registration Form" id = "registerbutton" style = "margin-left:40%;">
+    </div>
+    <div class = "screen2" id = "register" style ="display:none">
+        <h2 align = "center" class="gallery-item" style="font-size: 34px;font-weight:lighter">Register</h2>
+        <form>
+            <input type="text" id="name" placeholder="Enter your name" id = "name">
+            <h3 class = "gallery-item" style = "font-weight:lighter">Select Gender</h3>
+            <input type="radio" value="Male" name = "gender">Male
+            <input type="radio" name = "gender" value="Female">Female
+            <h3 class = "gallery-item" style = "font-weight:lighter">Select program</h3>
+            <select id="program">
+                <option>Airforce</option>
+                <option>Ground Force</option>
+                <option>Navy</option>
+            </select>
+            <br><br>
+            <input type = "button" onclick = register() value = "Register" id = "registerbutton" style="width:100px">
+            <p id="result"></p>
+        </form>
+        <br><br>
+        <input type = "button" onclick = "goback()" value = "Go Back" id = "backbutton" style = "width: 100px">
+    </div>
+    <script src = index.js></script>
+</body>
+</html>

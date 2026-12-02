@@ -1,0 +1,72 @@
+.homepage {
+    display: flex;
+    flex-direction: column;
+    scroll-behavior: smooth;
+    overflow-y: auto;
+    overflow-x: hidden;
+    justify-content: flex-start;
+    height: 100vh;
+}
+
+#tagline {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:xx-large;
+    color: green;
+    margin: 0px 60px 0px 0px;
+}
+
+#cover-img {
+    width: 1180px;
+    height: 540px;
+    border-radius: 8px;
+    margin: 10px 10px 0px 10px;
+}
+#gallery_img {
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+.gallery-item {
+    font-size: 20px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+.gallery-item-header {
+    font-size: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.screen2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form {
+    width: 300px;
+    height: 300px;
+    background-color: #eaecef;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+}
+
+input[type="button"] {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    margin-top: 8px;
+    width: 20%;
+}
+
+nav {
+    display: flex;
+    scroll-behavior: smooth;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+    padding: 2px;
+}
